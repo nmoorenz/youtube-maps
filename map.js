@@ -65,6 +65,8 @@
     if (place.video_title && place.video_title !== place.title) {
       lines.push(esc(place.video_title));
     }
+    // Rough placement: location came from the title, not an exact pin.
+    if (place.rough) lines.push('<span class="approx">approximate location</span>');
     return lines.join("<br>");
   }
 
@@ -146,6 +148,10 @@
   const entries = [];   // { marker, lat, lng, place } for the search box
   let unplaced = 0;
 
+  // When a map distinguishes exact from rough placements, give exact thumbnails
+  // a green frame (rough ones are amber). Other maps keep the default frame.
+  const hasRough = places.some((p) => p && p.rough);
+
   places.forEach((place) => {
     if (place.lat == null || place.lng == null) {
       unplaced++;
@@ -173,8 +179,12 @@
     const thumb = `https://img.youtube.com/vi/${id}/hqdefault.jpg`;
     const watchUrl = `https://www.youtube.com/watch?v=${id}`;
 
+    // Frame colour distinguishes exact pins (green) from rough, title-derived
+    // placements (amber). Maps without rough entries keep the default frame.
+    const frameClass = place.rough ? " rough" : (hasRough ? " exact" : "");
+
     const html = `
-      <div class="yt-marker" title="${safeTitle}">
+      <div class="yt-marker${frameClass}" title="${safeTitle}">
         <img src="${thumb}" alt="${safeTitle}"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
         <div class="fallback">${safeTitle}</div>

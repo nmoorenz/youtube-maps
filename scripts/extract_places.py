@@ -53,6 +53,7 @@ import os
 import re
 import csv
 import json
+import html
 import argparse
 import sys
 import time
@@ -68,6 +69,11 @@ except ImportError:
 
 
 MAPS_DOMAINS = ("maps.app.goo.gl", "goo.gl/maps", "google.com/maps", "maps.google.")
+
+# Apple Maps links (used by the Scape & Destroy channel's "Pin to spot:" lines).
+# "maps.apple" also covers "maps.apple.com". The short /p/<id> form carries no
+# coordinates itself but redirects to a ...?coordinate=lat,lng URL (see COORD_PATTERNS).
+APPLE_DOMAINS = ("maps.apple",)
 
 # Label that starts a record. Must be followed by ":" / "：" / full-width space,
 # which prevents matching stray words like the "Store" in "Umi Store Map".
@@ -142,10 +148,11 @@ def parse_description(text, default_video_id=""):
 # --- Coordinate resolution (needs network) -------------------------------
 
 COORD_PATTERNS = [
-    re.compile(r"!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)"),   # exact place coords
-    re.compile(r"@(-?\d+\.\d+),(-?\d+\.\d+)"),        # map center
-    re.compile(r"[?&]ll=(-?\d+\.\d+),(-?\d+\.\d+)"),  # ll= param
-    re.compile(r"/(-?\d+\.\d+),(-?\d+\.\d+)"),        # path coords
+    re.compile(r"!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)"),             # Google: exact place coords
+    re.compile(r"[?&]coordinate=(-?\d+\.\d+),(-?\d+\.\d+)"),   # Apple: resolved place coords
+    re.compile(r"@(-?\d+\.\d+),(-?\d+\.\d+)"),                  # Google: map center
+    re.compile(r"[?&]ll=(-?\d+\.\d+),(-?\d+\.\d+)"),            # Apple/Google: ll= param
+    re.compile(r"/(-?\d+\.\d+),(-?\d+\.\d+)"),                  # path coords
 ]
 
 
@@ -210,12 +217,14 @@ def load_existing_entries(path):
         vm = re.search(r'video:\s*"([^"]*)"', blob)
         la = re.search(r"lat:\s*(null|-?\d+(?:\.\d+)?)", blob)
         ln = re.search(r"lng:\s*(null|-?\d+(?:\.\d+)?)", blob)
+        rg = re.search(r"rough:\s*true", blob)
         out.append({
             "title": tm.group(1),
             "location": lm.group(1) if lm else "",
             "video": vm.group(1) if vm else "",
             "lat": la.group(1) if la else "null",
             "lng": ln.group(1) if ln else "null",
+            "rough": bool(rg),
         })
     return out
 
@@ -284,6 +293,218 @@ def write_js(records, path, map_title):
     return path
 
 
+# --- Apple-Maps / per-video mode ------------------------------------------
+# For channels like Scape & Destroy, each video is one spot. The description
+# carries a "Pin to spot:" Apple Maps link (often, but not always). The marker
+# title is the video title. Videos whose spot has no shareable pin go on a
+# separate "unlisted" page instead of the map.
+
+def location_hint(title):
+    """Pull a rough place name out of a video title, e.g.
+    'I Made This Ditch Skateable In Martinez California' -> 'Martinez California'.
+    Returns "" when the title names no obvious place."""
+    # Text after the last standalone "in" / "at" (word-boundary), tidied up.
+    m = None
+    for mm in re.finditer(r"\b(?:in|at)\b", title or "", re.I):
+        m = mm
+    if not m:
+        return ""
+    tail = title[m.end():].strip(" \t\r\n-–—:,.")
+    tail = re.split(r"[|/(]", tail)[0].strip()      # drop trailing "| ..." etc.
+    # Reject obvious non-places (too long, or clearly not a location phrase).
+    if not tail or len(tail) > 40:
+        return ""
+    return tail
+
+
+def nominatim(query, session, country="us", cache=None):
+    """Geocode a free-text place via OpenStreetMap. Returns (lat, lng) or (None, None)."""
+    if cache is None:
+        cache = {}
+    if query in cache:
+        return cache[query]
+    params = {"q": query, "format": "json", "limit": 1}
+    if country:
+        params["countrycodes"] = country
+    headers = {"User-Agent": "youtube-maps-geocode/1.0 (personal project)"}
+    lat = lng = None
+    try:
+        r = session.get("https://nominatim.openstreetmap.org/search",
+                        params=params, headers=headers, timeout=25)
+        if r.status_code == 200 and r.json():
+            lat = round(float(r.json()[0]["lat"]), 6)
+            lng = round(float(r.json()[0]["lon"]), 6)
+    except Exception as exc:
+        print("      rough lookup failed for %r (%s)" % (query, exc))
+    cache[query] = (lat, lng)
+    time.sleep(1.1)  # Nominatim policy: <= 1 request/second
+    return lat, lng
+
+
+def find_apple_url(text):
+    """Return the first Apple Maps link in a description, or ""."""
+    for u in URL_RE.findall(text or ""):
+        m, _v = unwrap_url(u)                 # unwrap a YouTube redirect if present
+        if m and any(d in m for d in APPLE_DOMAINS):
+            if "[" in m or "..." in m:        # skip truncated display text
+                continue
+            return m.rstrip(").,")
+    return ""
+
+
+def parse_apple_videos(videos):
+    """One record per video: title + its Apple pin link (if any)."""
+    records = []
+    for v in videos:
+        records.append({
+            "name": v.get("title", "") or "",         # marker title = video title
+            "maps_url": find_apple_url(v.get("description", "")),
+            "video_id": v.get("id", "") or "",
+            "address": "",
+            "lat": None,
+            "lng": None,
+        })
+    return records
+
+
+def write_apple_js(placed, path, map_title):
+    """Write the map data file (placed spots only)."""
+    safe_title = map_title.replace('"', "'")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("// Generated by extract_places.py --apple (non-destructive merge).\n")
+        f.write("// One spot per video; title is the video title. Loaded before map.js.\n\n")
+        f.write('const MAP_TITLE = "%s";\n\n' % safe_title)
+        f.write("// rough: true marks a spot placed from the town in the title, not an exact pin.\n")
+        f.write("const PLACES = [\n")
+        for e in placed:
+            rough = ", rough: true" if e.get("rough") else ""
+            f.write('  { title: "%s", location: "%s", video: "%s", lat: %s, lng: %s%s },\n'
+                    % (e["title"], e["location"], e["video"], e["lat"], e["lng"], rough))
+        f.write("];\n")
+
+
+UNLISTED_HEAD = """<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<title>%(title)s</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 24px; color: #1a1a1a; }
+  nav.nav { font-size: 13px; margin: 0 0 16px; }
+  nav.nav a { margin-right: 2px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .summary { color: #444; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%%; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e3e3; vertical-align: top; }
+  th { background: #f4f5f7; }
+  td.reason { color: #777; white-space: nowrap; }
+  a { color: #1976d2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style></head><body>
+"""
+
+
+def write_unlisted(unplaced, html_path, json_path, slug, page_title, map_file):
+    """Write the data + page listing videos whose spot isn't on the map."""
+    with open(json_path, "w", encoding="utf-8") as f:
+        json.dump(unplaced, f, ensure_ascii=False, indent=2)
+
+    nav = ('<nav class="nav"><a href="index.html">&larr; All maps</a> &middot; '
+           '<a href="%s">Map</a> &middot; <a href="%s-unlisted.html">Unlisted spots</a></nav>'
+           % (map_file, slug))
+    parts = [UNLISTED_HEAD % {"title": html.escape(page_title)}]
+    parts.append(nav)
+    parts.append("<h1>%s</h1>" % html.escape(page_title))
+    parts.append('<div class="summary">%d video(s) with no location to map &mdash; no shareable '
+                 'pin, and no place named in the title to fall back on.</div>' % len(unplaced))
+    parts.append('<table><thead><tr><th>Video</th><th>Why not mapped</th></tr></thead><tbody>')
+    for u in unplaced:
+        link = ('<a href="%s" target="_blank" rel="noopener">%s</a>'
+                % (html.escape(u["url"]), html.escape(u["title"]))) if u.get("url") else html.escape(u["title"])
+        parts.append('<tr><td>%s</td><td class="reason">%s</td></tr>'
+                     % (link, html.escape(u["reason"])))
+    parts.append('</tbody></table></body></html>')
+    with open(html_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(parts))
+
+
+def run_apple(videos, slug, map_title, resolve):
+    """Full per-video Apple flow: parse, resolve, write map + unlisted outputs."""
+    records = parse_apple_videos(videos)
+    with_pin = sum(1 for r in records if r["maps_url"])
+    print("%d video(s); %d have an Apple pin link." % (len(records), with_pin))
+    records = collect(records, resolve)
+
+    js_path = os.path.join(ROOT, slug + ".js")
+    html_path = os.path.join(ROOT, slug + "-unlisted.html")
+    json_path = os.path.join(DATA, slug + "-unlisted.json")
+
+    # Rough fallback: for videos whose exact pin didn't resolve, try to place
+    # them from the town named in the title (marked rough, shown differently).
+    rough_n = 0
+    if resolve:
+        session = requests.Session()
+        cache = {}
+        for r in records:
+            if r["lat"] is not None or r["lng"] is not None:
+                continue
+            hint = location_hint(r["name"])
+            if not hint:
+                continue
+            la, ln = nominatim(hint, session, "us", cache)
+            if la is not None:
+                r["rough_lat"], r["rough_lng"], r["rough_loc"] = la, ln, hint
+                rough_n += 1
+
+    # Non-destructive: keep coordinates already set by hand in the existing .js.
+    existing = {e["video"]: e for e in load_existing_entries(js_path)}
+
+    placed, placed_videos = [], set()
+    for r in records:
+        vu = video_url(r["video_id"])
+        if not vu:
+            continue
+        old = existing.get(vu)
+        if old and old["lat"] != "null" and old["lng"] != "null" and not old["rough"]:
+            placed.append(old)                       # preserve hand-set / exact entry
+        elif r["lat"] is not None and r["lng"] is not None:
+            placed.append({"title": clean(r["name"]), "location": clean(r["address"]),
+                           "video": vu, "lat": str(r["lat"]), "lng": str(r["lng"])})
+        elif r.get("rough_lat") is not None:
+            placed.append({"title": clean(r["name"]), "location": clean(r["rough_loc"]),
+                           "video": vu, "lat": str(r["rough_lat"]), "lng": str(r["rough_lng"]),
+                           "rough": True})
+        elif old and old["lat"] != "null" and old["lng"] != "null":
+            placed.append(old)                       # keep a previously-geocoded rough pin
+        else:
+            continue
+        placed_videos.add(vu)
+
+    # Keep any hand-added existing entries for videos not in this fetch.
+    for vu, old in existing.items():
+        if vu not in placed_videos and old["lat"] != "null" and old["lng"] != "null":
+            placed.append(old)
+            placed_videos.add(vu)
+
+    unplaced = []
+    for r in records:
+        vu = video_url(r["video_id"])
+        if vu in placed_videos:
+            continue
+        reason = ("Pin couldn't be resolved (private or unshared spot)"
+                  if r["maps_url"] else "No map pin or place name to go on")
+        unplaced.append({"title": r["name"], "url": vu, "maps_url": r["maps_url"], "reason": reason})
+
+    exact_n = sum(1 for p in placed if not p.get("rough"))
+    rough_shown = sum(1 for p in placed if p.get("rough"))
+    print("Placed %d exact + %d rough; %d unlisted." % (exact_n, rough_shown, len(unplaced)))
+    write_apple_js(placed, js_path, map_title)
+    write_unlisted(unplaced, html_path, json_path, slug, map_title + " — unlisted spots", slug + ".html")
+    write_csv([{**r, "lat": r["lat"], "lng": r["lng"]} for r in records])
+    print("Wrote %s (%d mapped), %s (%d unlisted)."
+          % (js_path, len(placed), html_path, len(unplaced)))
+
+
 # --- Built-in demo data ---------------------------------------------------
 
 DEMO = [
@@ -317,7 +538,20 @@ def main():
     ap.add_argument("--resolve", action="store_true", help="Follow maps links to get lat/lng (needs internet)")
     ap.add_argument("--js", help="Also write a map-ready PLACES data file to this path")
     ap.add_argument("--title", default="YouTube Map", help="MAP_TITLE for the --js output")
+    ap.add_argument("--apple", action="store_true",
+                    help="Per-video Apple Maps mode (one spot per video; title = video title). "
+                         "Writes <slug>.js + <slug>-unlisted.html. Needs --json and --slug.")
+    ap.add_argument("--slug", help="output slug for --apple mode (e.g. scape-and-destroy)")
     args = ap.parse_args()
+
+    # Apple per-video mode is a self-contained path.
+    if args.apple:
+        if not args.json or not args.slug:
+            sys.exit("--apple needs --json <videos.json> and --slug <name>.")
+        with open(args.json, encoding="utf-8") as f:
+            videos = json.load(f)
+        run_apple(videos, args.slug, args.title, args.resolve)
+        return
 
     records = []
 

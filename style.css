@@ -19,6 +19,10 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, Seg
 .yt-marker:hover { transform: scale(1.12); z-index: 1000; }
 .yt-marker img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
+/* Frame colour by placement accuracy: green = exact pin, amber = rough (from the title). */
+.yt-marker.exact { border-color: #1a7f37; }
+.yt-marker.rough { border-color: #e8820c; }
+
 /* Little red play badge in the corner */
 .yt-marker .play {
   position: absolute; right: 4px; bottom: 4px;
@@ -42,6 +46,7 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, Seg
   text-align: center; line-height: 1.35;
 }
 .leaflet-tooltip.yt-tip strong { font-weight: 700; }
+.leaflet-tooltip.yt-tip .approx { color: #e8820c; font-size: 11px; }
 
 /* Search box (top-right of the map). */
 .map-search {

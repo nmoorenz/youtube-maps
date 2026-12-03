@@ -115,6 +115,8 @@ REGIONS = {
     "uk-full": (49.0, -11.0, 61.0, 2.2),     # also includes Channel Islands & Shetland (zooms out more)
     "gb": (49.9, -8.7, 59.5, 1.9),           # Great Britain only
     "japan": (30.5, 129.0, 45.7, 146.0),
+    "us": (24.5, -125.0, 49.5, -66.9),       # continental USA
+    "california": (32.5, -124.5, 42.1, -114.1),
 }
 
 

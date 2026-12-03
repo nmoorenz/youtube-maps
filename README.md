@@ -20,9 +20,13 @@ youtube-maps/
   japanese-food-noodles.js     That channel's data (MAP_TITLE + PLACES)
   japanese-food-noodles.png    That channel's home-page thumbnail
   timeteam-classics.{html,js,png}
+  scape-and-destroy.html       A channel page (links to its unlisted-spots page)
+  scape-and-destroy.js         That channel's data (one spot per video)
+  scape-and-destroy.png        That channel's home-page thumbnail
+  scape-and-destroy-unlisted.html   Videos whose spot has no shareable pin
   scripts/
     fetch_channel.py           Pulls video metadata from a channel
-    extract_places.py          Pulls names + coordinates from video descriptions
+    extract_places.py          Pulls locations from descriptions (Google shop labels, or --apple per-video pins)
     geocode.py                 Fills only the missing coordinates in a .js (non-destructive)
     parse_timeteam.py          Parses locations from Time Team titles into a CSV
     wiki_episodes.py           Builds a Time Team episode list (with coords) from Wikipedia
@@ -186,6 +190,47 @@ Step 1 already lists every video with its **video title** as the marker name
 and `lat`/`lng` set to `null`, so you can just fill in coordinates by hand.
 Note that `fetch_channel.py` itself never parses descriptions, so it works on
 any channel regardless of format.
+
+### Apple Maps pins, one per video (Scape & Destroy)
+
+The Scape & Destroy channel is one spot per video: the description carries a
+`Pin to spot:` Apple Maps link, and the marker title is the video title. Some
+videos have no shareable pin (the site is private, or the pin wasn't shared),
+and those go on a separate page rather than the map.
+
+`extract_places.py --apple` handles this shape:
+
+```
+python scripts/fetch_channel.py "https://www.youtube.com/@ScapeandDestroy" --out scape-and-destroy
+python scripts/extract_places.py --json data/scape-and-destroy.json --apple --slug scape-and-destroy --title "Scape & Destroy" --resolve
+python scripts/make_previews.py scape-and-destroy.js --region california
+```
+
+(Use `--region us` instead once spots spread beyond California, or omit
+`--region` to frame tightly to wherever the pins actually are.)
+
+The `--apple` run reads every video and places it into one of three tiers:
+
+1. **Exact** — the description's Apple link resolves to coordinates. Apple's
+   short `maps.apple/p/<id>` links carry no coordinates themselves but redirect
+   to a `…?coordinate=lat,lng` URL, which `--resolve` reads (so this needs
+   internet and `requests`). Shown as a thumbnail with a green frame.
+2. **Rough** — no exact pin, but the title names a town (e.g. "…In Martinez
+   California"), which is geocoded via OpenStreetMap. Shown as a thumbnail with
+   an amber frame, and `rough: true` in the data.
+3. **Unlisted** — no pin and no place name in the title. Listed on a separate
+   page instead of the map.
+
+It writes two things at the root:
+
+- `scape-and-destroy.js` — the map data (exact + rough spots; `rough: true`
+  flags the approximate ones)
+- `scape-and-destroy-unlisted.html` — the videos with no location at all,
+  backed by `data/scape-and-destroy-unlisted.json`
+
+Both are regenerated on each run, and the map `.js` is non-destructive: any
+coordinates you set by hand are kept. The page and home-page card already exist,
+so a refresh is just the three commands above.
 
 ### Channel-specific parsers
 

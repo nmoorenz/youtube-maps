@@ -5,6 +5,20 @@
 const MAP_TITLE = "Timeteam Classics";
 
 const PLACES = [
+  { title: "School Diggers Medieval - Full Episode | S14 EP3 | Time Team - Hooke Court, Dorset", video: "https://www.youtube.com/watch?v=57rhhiaJlVw", lat: null, lng: null },
+  { title: "Did Cavemen Live Here? Unearthing Stone Age Secrets at Cheddar Gorge | Time Team - S6 E4", video: "https://www.youtube.com/watch?v=rP_iFH0_SZE", lat: null, lng: null },
+  { title: "Lost Norman Cathedral? Uncovering Thetford’s Medieval Secrets | Time Team - S6 E3", video: "https://www.youtube.com/watch?v=vCxWWNLvpEo", lat: null, lng: null },
+  { title: "🌪️🌧️ The 5 WORST Weather Digs! – Full Episodes | Time Team Classics", video: "https://www.youtube.com/watch?v=yf_c1_1ErZU", lat: null, lng: null },
+  { title: "Roman Ruins Discovered in a British Backyard - Ancient Pottery & Lost Buildings | Time Team - S6 E2", video: "https://www.youtube.com/watch?v=-aiabeQfCao", lat: null, lng: null },
+  { title: "Unearthing Josiah Wedgwood's Lost Pottery Factory - Archaeological Discovery! | Time Team - S6 E1", video: "https://www.youtube.com/watch?v=xnQU0YYIvu8", lat: null, lng: null },
+  { title: "There's No Place Like Rome 🇮🇹 - Full Episode | S14 EP2 | Time Team - Blacklands, Somerset", video: "https://www.youtube.com/watch?v=6t9xHuAmD04", lat: null, lng: null },
+  { title: "A Roman Bath House and Edwardian Folly - Full Episode | S11 EP2 | Time Team - Whitestaunton", video: "https://www.youtube.com/watch?v=p-bQAt4FDCE", lat: null, lng: null },
+  { title: "Lost Medieval Village Unearthed - Secrets of High Wurzel Revealed! | Time Team - S5 E8", video: "https://www.youtube.com/watch?v=uv-ElUj3srM", lat: null, lng: null },
+  { title: "Secrets of St Patrick's Monastery - Unearthing Early Christian Ireland | Time Team - S5 E7", video: "https://www.youtube.com/watch?v=ZzRW2oUx95E", lat: null, lng: null },
+  { title: "Finds on the Fairway | Full Episode | S14 EP1 | Time Team: Mount Murray, Isle of Man", video: "https://www.youtube.com/watch?v=F19kID8YDzg", lat: null, lng: null },
+  { title: "In Search of the Brigittine Abbey - Full Episode | S11 EP1 | Time Team - Syon House, London", video: "https://www.youtube.com/watch?v=m9zgkmrKBbI", lat: null, lng: null },
+  { title: "Unearthing the Beaker Folk - Lost Copper Age Secrets of Mallorca Revealed | Time Team - S5 E5", video: "https://www.youtube.com/watch?v=_H136pZya-Y", lat: null, lng: null },
+  { title: "Lost Tudor Palace Discovered - Unearthing Queen Elizabeth’s Richmond Palace | Time Team - S5 E1", video: "https://www.youtube.com/watch?v=owEXwseOH1s", lat: null, lng: null },
   { title: "Lost Roman Villa Discovered Beneath Army Barracks in Wiltshire | Time Team - S4 E6", video: "https://www.youtube.com/watch?v=_6NpyF6WL20", lat: null, lng: null },
   { title: "Lost Industrial Revolution Factory Unearthed Beneath Birmingham Back Gardens | Time Team - S4 E3", video: "https://www.youtube.com/watch?v=57W9ANL6BB8", lat: null, lng: null },
   { title: "Lost Dark Age Palace Revealed: Secrets of the Langorse Crannog Uncovered | Time Team - S1 E4", video: "https://www.youtube.com/watch?v=mCH75Aw-CuQ", lat: null, lng: null },

@@ -30,9 +30,9 @@ season,episode,title,location,has_coords,found,match_method,match_score,video_ti
 5,7,"Episode Seven (Cathedral Hill, Downpatrick, County Down)","Downpatrick, County Down",True,True,season/episode,0.633,"Cathedral Hill (Full Episode) | S5 EP7 | Time Team (Downpatrick, County Down)",https://www.youtube.com/watch?v=8KrRsZfju2c
 5,8,Episode Eight (High Worsall),"High Worsall, North Yorkshire",True,True,season/episode,0.495,"High Worsall (Full Episode) | S5 EP8 | Time Team (High Worsall, North Yorkshire)",https://www.youtube.com/watch?v=p0SVGPGxLJI
 6,1,Wedgwood's First Factory,"Burslem, Stoke-on-Trent",True,True,season/episode,1.0,"Wedgwood's First Factory (Full Episode) | S6 EP1 | Time Team (Burslem, Stoke-on-Trent)",https://www.youtube.com/watch?v=zBg4_qb3Qmo
-6,2,"Episode Two (Roman Building, Papcastle, Cumbria)","Papcastle, Cumbria",True,False,,0.526,,
-6,3,"Episode Three (Dominican Friary, Thetford, Norfolk)","Thetford, Norfolk",True,False,,0.436,,
-6,4,Cooper's Hole,"Cheddar Gorge, Somerset",True,False,,0.408,,
+6,2,"Episode Two (Roman Building, Papcastle, Cumbria)","Papcastle, Cumbria",True,True,season/episode,0.281,Roman Ruins Discovered in a British Backyard - Ancient Pottery & Lost Buildings | Time Team - S6 E2,https://www.youtube.com/watch?v=-aiabeQfCao
+6,3,"Episode Three (Dominican Friary, Thetford, Norfolk)","Thetford, Norfolk",True,True,season/episode,0.325,Lost Norman Cathedral? Uncovering Thetford’s Medieval Secrets | Time Team - S6 E3,https://www.youtube.com/watch?v=vCxWWNLvpEo
+6,4,Cooper's Hole,"Cheddar Gorge, Somerset",True,True,season/episode,0.188,Did Cavemen Live Here? Unearthing Stone Age Secrets at Cheddar Gorge | Time Team - S6 E4,https://www.youtube.com/watch?v=rP_iFH0_SZE
 6,5,"Episode Five (Plympton, Devon)","Plympton, Devon",True,False,,0.477,,
 6,6,"Episode Six (Medieval Dockyard, Smallhythe, Kent)","Smallhythe, Kent",True,False,,0.483,,
 6,7,"Episode Seven (Roman Bath-house, Beauport Park, Sussex)","Beauport Park, East Sussex",True,True,season/episode,0.603,"The Roman Bathhouse (Full Episode) | S6 EP7 | Time Team (Beauport Park, East Sussex)",https://www.youtube.com/watch?v=NIi6iMinOug
@@ -94,8 +94,8 @@ season,episode,title,location,has_coords,found,match_method,match_score,video_ti
 10,11,Not a Blot on the Landscape,"Castle Howard, North Yorkshire",True,True,season/episode,0.207,The Lost Village Beneath Castle Howard - Unearthing Henderskelf's Secrets | Time Team - S10 E11,https://www.youtube.com/watch?v=38ZWfCDmWBw
 10,12,A View to a Kiln,"Sedgefield, County Durham",True,True,season/episode,1.0,"A View to a Kiln (Full Episode) | S10 EP12 | Full Episode | Time Team (Sedgefield, County Durham)",https://www.youtube.com/watch?v=g6mnleThc_M
 10,13,Jailhouse Rocks,"Appleby-in-Westmorland, Cumbria",True,False,,0.409,,
-11,1,In Search of the Brigittine Abbey,"Syon House, London",True,False,,0.564,,
-11,2,A Roman Bath House and Edwardian Folly,"Whitestaunton Manor, Somerset",True,False,,0.475,,
+11,1,In Search of the Brigittine Abbey,"Syon House, London",True,True,season/episode,1.0,"In Search of the Brigittine Abbey - Full Episode | S11 EP1 | Time Team - Syon House, London",https://www.youtube.com/watch?v=m9zgkmrKBbI
+11,2,A Roman Bath House and Edwardian Folly,"Whitestaunton Manor, Somerset",True,True,season/episode,1.0,A Roman Bath House and Edwardian Folly - Full Episode | S11 EP2 | Time Team - Whitestaunton,https://www.youtube.com/watch?v=p-bQAt4FDCE
 11,3,The Crannog in the Loch,"Loch Migdale, Scottish Highlands",True,False,,0.526,,
 11,4,Saxon Burials on the Ridge,"South Carlton, Lincolnshire",True,True,season/episode,0.283,Unearthing the Lost Anglo-Saxon Cemetery - Warrior Women & Ancient Secrets | Time Team - S11 E4,https://www.youtube.com/watch?v=BgVewdM-BOQ
 11,5,The Roman Fort That Wasn't There,"Syndale, Kent",True,True,title,1.0,The Roman Fort That Wasn't There | FULL EPISODE | Time Team,https://www.youtube.com/watch?v=lFc7SpPINDU
@@ -133,9 +133,9 @@ season,episode,title,location,has_coords,found,match_method,match_score,video_ti
 13,11,Early Bath,"Ffrith, Flintshire",True,True,season/episode,1.0,"Early Bath (Full Episode) | S13 EP11 | Time Team (Ffrith, Flintshire)",https://www.youtube.com/watch?v=9148ynNBbMg
 13,12,The Taxman's Tavern - A Roman Mansio,"Alfoldean, Horsham, West Sussex",True,True,season/episode,0.587,The Taxman's Tavern: Roman Mansion (Full Episode) | S13 EP12 | Time Team (Alfoldean),https://www.youtube.com/watch?v=OubmpRSxV1g
 13,13,Scotch Broch,"Applecross, Scottish Highlands",True,True,season/episode,1.0,"Scotch Broch (Full Episode) | S13 EP13 | Time Team (Applecross, Scottish Highlands)",https://www.youtube.com/watch?v=6oAL4lqqeh0
-14,1,Finds on the Fairway,"Mount Murray, Isle of Man",True,True,season/episode,1.0,"Finds on the Fairway (Full Episode) | S14 EP1 | Time Team (Speke Keeill, Isle of Man)",https://www.youtube.com/watch?v=kW3UQEDQ0zQ
-14,2,There's No Place Like Rome,"Blacklands, near Frome, Somerset",True,True,season/episode,1.0,"There’s No Place Like Rome (Full Episode) | S14 EP2 | Time Team (Blacklands, Somerset)",https://www.youtube.com/watch?v=i_aavjEEynw
-14,3,School Diggers Medieval,"Hooke Court, Dorset",True,True,season/episode,0.437,"School Diggers (Full Episode) | S14 EP3 | Time Team (Hooke Court, Dorset)",https://www.youtube.com/watch?v=fUEy0ibHMc0
+14,1,Finds on the Fairway,"Mount Murray, Isle of Man",True,True,season/episode,1.0,"Finds on the Fairway | Full Episode | S14 EP1 | Time Team: Mount Murray, Isle of Man",https://www.youtube.com/watch?v=F19kID8YDzg
+14,2,There's No Place Like Rome,"Blacklands, near Frome, Somerset",True,True,season/episode,1.0,"There's No Place Like Rome 🇮🇹 - Full Episode | S14 EP2 | Time Team - Blacklands, Somerset",https://www.youtube.com/watch?v=6t9xHuAmD04
+14,3,School Diggers Medieval,"Hooke Court, Dorset",True,True,season/episode,1.0,"School Diggers Medieval - Full Episode | S14 EP3 | Time Team - Hooke Court, Dorset",https://www.youtube.com/watch?v=57rhhiaJlVw
 14,4,The Druids' Last Stand,"Amlwch, Anglesey",True,True,season/episode,1.0,The Druids' Last Stand (Full Episode) | S14 EP4 | Time Team,https://www.youtube.com/watch?v=ZJ7MzmZ3MGA
 14,5,Sharpe's Redoubt,"Sandgate, Kent",True,True,season/episode,1.0,"Sharpe’s Redoubt (Full Episode) | S14 EP5 | Time Team (Sandgate, Kent)",https://www.youtube.com/watch?v=4zM7kZiz6HY
 14,6,A Port and Stilton,"Stilton, Cambridgeshire",True,True,season/episode,1.0,"A Port And Stilton (Full Episode) | S14 EP6 | Time Team (Stilton, Cambridgeshire)",https://www.youtube.com/watch?v=p8TyT1erodE
