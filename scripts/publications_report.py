@@ -82,7 +82,10 @@ HEAD = """<!DOCTYPE html>
   nav.nav { font-size: 13px; margin: 0 0 16px; }
   nav.nav a { margin-right: 2px; }
   h1 { font-size: 22px; margin: 0 0 4px; }
-  .summary { color: #444; margin-bottom: 16px; }
+  .summary { color: #444; margin-bottom: 8px; }
+  .source { color: #444; font-size: 13px; margin-bottom: 16px; }
+  .source a { color: #1976d2; text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
   table { border-collapse: collapse; width: 100%%; font-size: 13px; }
   th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #e3e3e3; vertical-align: top; }
   th { position: sticky; top: 0; background: #f4f5f7; cursor: pointer; }
@@ -137,6 +140,9 @@ def write_html(rows, path, title):
     parts.append('<div class="summary">%d videos &middot; newest first &middot; '
                  '<strong>%d are the first upload of their episode</strong> &middot; '
                  '%d are re-uploads of an episode posted earlier</div>' % (len(rows), new_eps, reposts))
+    parts.append('<div class="source">Uploads from the '
+                 '<a href="https://www.youtube.com/@TimeTeamClassics" '
+                 'target="_blank" rel="noopener">Time Team Classics YouTube channel</a>.</div>')
 
     parts.append('<table><thead><tr>'
                  '<th>Uploaded</th><th>S/E</th><th>YouTube title</th><th>Published before</th>'

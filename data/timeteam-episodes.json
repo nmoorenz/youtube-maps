@@ -6,7 +6,8 @@
     "location": "Dorchester, Oxfordshire",
     "lat": 51.643934,
     "lng": -1.165309,
-    "year": ""
+    "year": "",
+    "date": ""
   },
   {
     "season": 1,
@@ -15,7 +16,8 @@
     "location": "Location[2]",
     "lat": null,
     "lng": null,
-    "year": ""
+    "year": "",
+    "date": ""
   },
   {
     "season": 1,
@@ -24,7 +26,8 @@
     "location": "Athelney, Somerset",
     "lat": 51.059011,
     "lng": -2.936678,
-    "year": "1994"
+    "year": "1994",
+    "date": "1994-01-16"
   },
   {
     "season": 1,
@@ -33,7 +36,8 @@
     "location": "Ribchester, Lancashire",
     "lat": 53.811145,
     "lng": -2.532268,
-    "year": "1994"
+    "year": "1994",
+    "date": "1994-01-23"
   },
   {
     "season": 1,
@@ -42,7 +46,8 @@
     "location": "Much Wenlock, Shropshire",
     "lat": 52.595906,
     "lng": -2.55725,
-    "year": "1994"
+    "year": "1994",
+    "date": "1994-01-30"
   },
   {
     "season": 1,
@@ -51,7 +56,8 @@
     "location": "Llangorse Lake, Powys",
     "lat": 51.933672,
     "lng": -3.268508,
-    "year": "1994"
+    "year": "1994",
+    "date": "1994-02-06"
   },
   {
     "season": 2,
@@ -60,7 +66,8 @@
     "location": "Finlaggan, Islay",
     "lat": 55.834867,
     "lng": -6.171225,
-    "year": "1995"
+    "year": "1995",
+    "date": "1995-01-08"
   },
   {
     "season": 2,
@@ -69,7 +76,8 @@
     "location": "Winterbourne Gunner, Wiltshire",
     "lat": 51.115883,
     "lng": -1.740619,
-    "year": "1995"
+    "year": "1995",
+    "date": "1995-01-15"
   },
   {
     "season": 2,
@@ -78,7 +86,8 @@
     "location": "Tockenham, Wiltshire",
     "lat": 51.512439,
     "lng": -1.944539,
-    "year": "1995"
+    "year": "1995",
+    "date": "1995-01-22"
   },
   {
     "season": 2,
@@ -87,7 +96,8 @@
     "location": "Lambeth Palace, London",
     "lat": 51.496999,
     "lng": -0.11865,
-    "year": "1995"
+    "year": "1995",
+    "date": "1995-01-29"
   },
   {
     "season": 2,
@@ -96,7 +106,8 @@
     "location": "Hylton Castle, Sunderland",
     "lat": 54.92253,
     "lng": -1.44318,
-    "year": "1995"
+    "year": "1995",
+    "date": "1995-02-05"
   },
   {
     "season": 3,
@@ -105,7 +116,8 @@
     "location": "Boleigh, CornwallTreveneague, Cornwall",
     "lat": 50.071303,
     "lng": -5.582972,
-    "year": "1996"
+    "year": "1996",
+    "date": "1996-01-07"
   },
   {
     "season": 3,
@@ -114,7 +126,8 @@
     "location": "Stanton Harcourt, Oxfordshire",
     "lat": 51.741998,
     "lng": -1.402281,
-    "year": "1996"
+    "year": "1996",
+    "date": "1996-01-14"
   },
   {
     "season": 3,
@@ -123,7 +136,8 @@
     "location": "Templecombe, Somerset",
     "lat": 50.997661,
     "lng": -2.415219,
-    "year": "1996"
+    "year": "1996",
+    "date": "1996-01-21"
   },
   {
     "season": 3,
@@ -132,7 +146,8 @@
     "location": "Teignmouth, Devon",
     "lat": 50.548171,
     "lng": -3.48941,
-    "year": "1996"
+    "year": "1996",
+    "date": "1996-01-28"
   },
   {
     "season": 3,
@@ -141,7 +156,8 @@
     "location": "Emain MachaCreeveroeHaughey's FortBallydoo",
     "lat": 54.3453,
     "lng": -6.7186,
-    "year": "1996"
+    "year": "1996",
+    "date": "1996-02-04"
   },
   {
     "season": 3,
@@ -150,7 +166,8 @@
     "location": "Lavenham, Suffolk",
     "lat": 52.12409,
     "lng": 0.83037,
-    "year": "1996"
+    "year": "1996",
+    "date": "1996-02-11"
   },
   {
     "season": 4,
@@ -159,7 +176,8 @@
     "location": "St. Mary's City, Maryland, United States",
     "lat": 38.189167,
     "lng": -76.432222,
-    "year": "1997"
+    "year": "1997",
+    "date": "1997-01-05"
   },
   {
     "season": 4,
@@ -168,7 +186,8 @@
     "location": "Launceston, Cornwall",
     "lat": 50.639822,
     "lng": -4.334246,
-    "year": "1997"
+    "year": "1997",
+    "date": "1997-01-12"
   },
   {
     "season": 4,
@@ -177,7 +196,8 @@
     "location": "Soho, Birmingham",
     "lat": 52.498633,
     "lng": -1.923911,
-    "year": "1997"
+    "year": "1997",
+    "date": "1997-01-19"
   },
   {
     "season": 4,
@@ -186,7 +206,8 @@
     "location": "Govan, Glasgow",
     "lat": 55.864368,
     "lng": -4.312815,
-    "year": "1997"
+    "year": "1997",
+    "date": "1997-01-26"
   },
   {
     "season": 4,
@@ -195,7 +216,8 @@
     "location": "Malton, North Yorkshire",
     "lat": 54.134507,
     "lng": -0.792469,
-    "year": "1997"
+    "year": "1997",
+    "date": "1997-02-02"
   },
   {
     "season": 4,
@@ -204,7 +226,8 @@
     "location": "Netheravon, Wiltshire",
     "lat": 51.232406,
     "lng": -1.789822,
-    "year": "1997"
+    "year": "1997",
+    "date": "1997-02-09"
   },
   {
     "season": 5,
@@ -213,7 +236,8 @@
     "location": "Richmond, Surrey",
     "lat": 51.460373,
     "lng": -0.310116,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-01-04"
   },
   {
     "season": 5,
@@ -222,7 +246,8 @@
     "location": "Greylake, Somerset",
     "lat": 51.098932,
     "lng": -2.869454,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-01-11"
   },
   {
     "season": 5,
@@ -231,7 +256,8 @@
     "location": "Sanday, Orkney",
     "lat": 59.264121,
     "lng": -2.60732,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-01-18"
   },
   {
     "season": 5,
@@ -240,7 +266,8 @@
     "location": "Turkdean, Gloucestershire",
     "lat": 51.86964,
     "lng": -1.85854,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-01-25"
   },
   {
     "season": 5,
@@ -249,7 +276,8 @@
     "location": "Deià, Mallorca, Spain",
     "lat": 39.712479,
     "lng": 2.600798,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-02-01"
   },
   {
     "season": 5,
@@ -258,7 +286,8 @@
     "location": "Aston Eyre, Shropshire",
     "lat": 52.543986,
     "lng": -2.513156,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-02-08"
   },
   {
     "season": 5,
@@ -267,7 +296,8 @@
     "location": "Downpatrick, County Down",
     "lat": 54.327224,
     "lng": -5.721692,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-02-22"
   },
   {
     "season": 5,
@@ -276,7 +306,8 @@
     "location": "High Worsall, North Yorkshire",
     "lat": 54.478678,
     "lng": -1.405971,
-    "year": "1998"
+    "year": "1998",
+    "date": "1998-03-01"
   },
   {
     "season": 6,
@@ -285,7 +316,8 @@
     "location": "Burslem, Stoke-on-Trent",
     "lat": 53.045818,
     "lng": -2.196994,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-01-03"
   },
   {
     "season": 6,
@@ -294,7 +326,8 @@
     "location": "Papcastle, Cumbria",
     "lat": 54.668705,
     "lng": -3.380394,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-01-10"
   },
   {
     "season": 6,
@@ -303,7 +336,8 @@
     "location": "Thetford, Norfolk",
     "lat": 52.413928,
     "lng": 0.744887,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-01-17"
   },
   {
     "season": 6,
@@ -312,7 +346,8 @@
     "location": "Cheddar Gorge, Somerset",
     "lat": 51.282857,
     "lng": -2.763778,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-01-24"
   },
   {
     "season": 6,
@@ -321,7 +356,8 @@
     "location": "Plympton, Devon",
     "lat": 50.382626,
     "lng": -4.047981,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-01-31"
   },
   {
     "season": 6,
@@ -330,7 +366,8 @@
     "location": "Smallhythe, Kent",
     "lat": 51.038072,
     "lng": 0.700398,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-02-07"
   },
   {
     "season": 6,
@@ -339,7 +376,8 @@
     "location": "Beauport Park, East Sussex",
     "lat": 50.90247,
     "lng": 0.539778,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-02-14"
   },
   {
     "season": 6,
@@ -348,7 +386,8 @@
     "location": "Reedham marshes, Norfolk",
     "lat": 52.578406,
     "lng": 1.586435,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-02-21"
   },
   {
     "season": 6,
@@ -357,7 +396,8 @@
     "location": "Turkdean, Gloucestershire",
     "lat": 51.869354,
     "lng": -1.858265,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-02-28"
   },
   {
     "season": 6,
@@ -366,7 +406,8 @@
     "location": "Kemerton, Worcestershire",
     "lat": 52.028665,
     "lng": -2.086049,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-03-07"
   },
   {
     "season": 6,
@@ -375,7 +416,8 @@
     "location": "Bawsey, Norfolk",
     "lat": 52.759183,
     "lng": 0.462398,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-03-14"
   },
   {
     "season": 6,
@@ -384,7 +426,8 @@
     "location": "Nevis, West Indies",
     "lat": 17.152638,
     "lng": -62.612752,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-03-21"
   },
   {
     "season": 6,
@@ -393,7 +436,8 @@
     "location": "Nevis, West Indies",
     "lat": 17.152638,
     "lng": -62.612752,
-    "year": "1999"
+    "year": "1999",
+    "date": "1999-03-28"
   },
   {
     "season": 7,
@@ -402,7 +446,8 @@
     "location": "Denia, Spain",
     "lat": 38.840361,
     "lng": 0.113166,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-01-02"
   },
   {
     "season": 7,
@@ -411,7 +456,8 @@
     "location": "Cirencester, Gloucestershire",
     "lat": 51.712179,
     "lng": -1.961577,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-01-09"
   },
   {
     "season": 7,
@@ -420,7 +466,8 @@
     "location": "Wierre-Effroy, France",
     "lat": 50.778998,
     "lng": 1.741021,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-01-16"
   },
   {
     "season": 7,
@@ -429,7 +476,8 @@
     "location": "Waddon, Dorset",
     "lat": 50.670234,
     "lng": -2.545086,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-01-23"
   },
   {
     "season": 7,
@@ -438,7 +486,8 @@
     "location": "Birdoswald, Cumbria",
     "lat": 54.989232,
     "lng": -2.604935,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-01-30"
   },
   {
     "season": 7,
@@ -447,7 +496,8 @@
     "location": "Elveden, Suffolk",
     "lat": 52.392274,
     "lng": 0.658067,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-02-06"
   },
   {
     "season": 7,
@@ -456,7 +506,8 @@
     "location": "Coventry, West Midlands",
     "lat": 52.409056,
     "lng": -1.508557,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-02-13"
   },
   {
     "season": 7,
@@ -465,7 +516,8 @@
     "location": "Basing House, Hampshire",
     "lat": 51.270322,
     "lng": -1.052882,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-02-20"
   },
   {
     "season": 7,
@@ -474,7 +526,8 @@
     "location": "Flag Fen, Cambridgeshire",
     "lat": 52.575829,
     "lng": -0.1845,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-02-27"
   },
   {
     "season": 7,
@@ -483,7 +536,8 @@
     "location": "Sutton St Nicholas, Herefordshire",
     "lat": 52.109097,
     "lng": -2.702415,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-03-05"
   },
   {
     "season": 7,
@@ -492,7 +546,8 @@
     "location": "Greenwich, London",
     "lat": 51.47856,
     "lng": 0.004462,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-03-12"
   },
   {
     "season": 7,
@@ -501,7 +556,8 @@
     "location": "Hartlepool, County Durham",
     "lat": 54.695233,
     "lng": -1.180206,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-03-19"
   },
   {
     "season": 7,
@@ -510,7 +566,8 @@
     "location": "York, Yorkshire",
     "lat": 53.959484,
     "lng": -1.091878,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-03-26"
   },
   {
     "season": 8,
@@ -519,7 +576,8 @@
     "location": "Normanton, Lincolnshire",
     "lat": 53.003676,
     "lng": -0.601684,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-01-07"
   },
   {
     "season": 8,
@@ -528,7 +586,8 @@
     "location": "Alderton, Northamptonshire",
     "lat": 52.116304,
     "lng": -0.919547,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-01-14"
   },
   {
     "season": 8,
@@ -537,7 +596,8 @@
     "location": "Llygadwy, Powys",
     "lat": 51.884672,
     "lng": -3.234257,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-01-21"
   },
   {
     "season": 8,
@@ -546,7 +606,8 @@
     "location": "Waltham Field, Whittington, Gloucestershire",
     "lat": 51.886678,
     "lng": -1.991152,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-01-28"
   },
   {
     "season": 8,
@@ -555,7 +616,8 @@
     "location": "Blaenavon, Torfaen",
     "lat": 51.779242,
     "lng": -3.090618,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-02-04"
   },
   {
     "season": 8,
@@ -564,7 +626,8 @@
     "location": "Rycote, Thame, Oxfordshire",
     "lat": 51.737413,
     "lng": -1.035237,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-02-11"
   },
   {
     "season": 8,
@@ -573,7 +636,8 @@
     "location": "Salisbury Plain, Wiltshire",
     "lat": 51.257064,
     "lng": -1.737308,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-02-18"
   },
   {
     "season": 8,
@@ -582,7 +646,8 @@
     "location": "Alveston, Gloucestershire",
     "lat": 51.582499,
     "lng": -2.530707,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-02-25"
   },
   {
     "season": 8,
@@ -591,7 +656,8 @@
     "location": "Basildon, Berkshire",
     "lat": 51.509468,
     "lng": -1.126886,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-03-04"
   },
   {
     "season": 8,
@@ -600,7 +666,8 @@
     "location": "Lindisfarne, Northumberland",
     "lat": 55.670528,
     "lng": -1.798928,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-03-11"
   },
   {
     "season": 8,
@@ -609,7 +676,8 @@
     "location": "Bridgnorth, Shropshire",
     "lat": 52.532008,
     "lng": -2.41966,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-03-18"
   },
   {
     "season": 8,
@@ -618,7 +686,8 @@
     "location": "Canterbury, Kent",
     "lat": 51.278405,
     "lng": 1.077766,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-03-25"
   },
   {
     "season": 8,
@@ -627,7 +696,8 @@
     "location": "Winchester, Hampshire",
     "lat": 51.063401,
     "lng": -1.280206,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-04-01"
   },
   {
     "season": 9,
@@ -636,7 +706,8 @@
     "location": "Vauxhall, London",
     "lat": 51.485502,
     "lng": -0.127807,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-01-06"
   },
   {
     "season": 9,
@@ -645,7 +716,8 @@
     "location": "Ancaster, Lincolnshire",
     "lat": 52.980295,
     "lng": -0.533225,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-01-13"
   },
   {
     "season": 9,
@@ -654,7 +726,8 @@
     "location": "Kinlochbervie, Sutherland",
     "lat": 58.433263,
     "lng": -5.112194,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-01-20"
   },
   {
     "season": 9,
@@ -663,7 +736,8 @@
     "location": "Chicksands, Bedfordshire",
     "lat": 52.040364,
     "lng": -0.366011,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-01-27"
   },
   {
     "season": 9,
@@ -672,7 +746,8 @@
     "location": "Ironbridge Gorge, Shropshire",
     "lat": 52.646124,
     "lng": -2.577345,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-02-03"
   },
   {
     "season": 9,
@@ -681,7 +756,8 @@
     "location": "Cheshunt, Hertfordshire",
     "lat": 51.720624,
     "lng": -0.054145,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-02-10"
   },
   {
     "season": 9,
@@ -690,7 +766,8 @@
     "location": "Helford, Cornwall",
     "lat": 50.077478,
     "lng": -5.179886,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-02-17"
   },
   {
     "season": 9,
@@ -699,7 +776,8 @@
     "location": "High Ercall, Shropshire",
     "lat": 52.752459,
     "lng": -2.602659,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-02-24"
   },
   {
     "season": 9,
@@ -708,7 +786,8 @@
     "location": "Throckmorton, Worcestershire",
     "lat": 52.140294,
     "lng": -2.042171,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-03-03"
   },
   {
     "season": 9,
@@ -717,7 +796,8 @@
     "location": "Castleford, Yorkshire",
     "lat": 53.724441,
     "lng": -1.355467,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-03-10"
   },
   {
     "season": 9,
@@ -726,7 +806,8 @@
     "location": "Beaudesert, Warwickshire",
     "lat": 52.293401,
     "lng": -1.772098,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-03-17"
   },
   {
     "season": 9,
@@ -735,7 +816,8 @@
     "location": "Yaverland, Isle of Wight",
     "lat": 50.671732,
     "lng": -1.132267,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-03-24"
   },
   {
     "season": 9,
@@ -744,7 +826,8 @@
     "location": "Breamore, Hampshire",
     "lat": 50.954994,
     "lng": -1.772017,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-03-31"
   },
   {
     "season": 10,
@@ -753,7 +836,8 @@
     "location": "Raunds, Northamptonshire",
     "lat": 52.34462,
     "lng": -0.539447,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-01-05"
   },
   {
     "season": 10,
@@ -762,7 +846,8 @@
     "location": "Dinnington, Somerset",
     "lat": 50.917925,
     "lng": -2.849794,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-01-12"
   },
   {
     "season": 10,
@@ -771,7 +856,8 @@
     "location": "Carsington, Derbyshire",
     "lat": 53.080321,
     "lng": -1.64026,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-01-19"
   },
   {
     "season": 10,
@@ -780,7 +866,8 @@
     "location": "Fetlar, Shetland",
     "lat": 60.594936,
     "lng": -0.865374,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-01-26"
   },
   {
     "season": 10,
@@ -789,7 +876,8 @@
     "location": "Greenwich, London",
     "lat": 51.48223,
     "lng": -0.004201,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-02-02"
   },
   {
     "season": 10,
@@ -798,7 +886,8 @@
     "location": "Merton, London",
     "lat": 51.413519,
     "lng": -0.183752,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-02-09"
   },
   {
     "season": 10,
@@ -807,7 +896,8 @@
     "location": "Bath, Somerset",
     "lat": 51.387727,
     "lng": -2.366371,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-02-16"
   },
   {
     "season": 10,
@@ -816,7 +906,8 @@
     "location": "Athelney, Somerset",
     "lat": 51.058863,
     "lng": -2.934671,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-02-23"
   },
   {
     "season": 10,
@@ -825,7 +916,8 @@
     "location": "Kew Gardens, London",
     "lat": 51.483024,
     "lng": -0.294354,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-03-02"
   },
   {
     "season": 10,
@@ -834,7 +926,8 @@
     "location": "Leven, Fife",
     "lat": 56.207395,
     "lng": -3.003143,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-03-09"
   },
   {
     "season": 10,
@@ -843,7 +936,8 @@
     "location": "Castle Howard, North Yorkshire",
     "lat": 54.120905,
     "lng": -0.908317,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-03-16"
   },
   {
     "season": 10,
@@ -852,7 +946,8 @@
     "location": "Sedgefield, County Durham",
     "lat": 54.655019,
     "lng": -1.459104,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-03-23"
   },
   {
     "season": 10,
@@ -861,7 +956,8 @@
     "location": "Appleby-in-Westmorland, Cumbria",
     "lat": 54.578305,
     "lng": -2.488259,
-    "year": "2003"
+    "year": "2003",
+    "date": "2003-03-30"
   },
   {
     "season": 11,
@@ -870,7 +966,8 @@
     "location": "Syon House, London",
     "lat": 51.47634,
     "lng": -0.311899,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-01-04"
   },
   {
     "season": 11,
@@ -879,7 +976,8 @@
     "location": "Whitestaunton Manor, Somerset",
     "lat": 50.889703,
     "lng": -3.024814,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-01-11"
   },
   {
     "season": 11,
@@ -888,7 +986,8 @@
     "location": "Loch Migdale, Scottish Highlands",
     "lat": 57.892503,
     "lng": -4.319505,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-01-18"
   },
   {
     "season": 11,
@@ -897,7 +996,8 @@
     "location": "South Carlton, Lincolnshire",
     "lat": 53.28181,
     "lng": -0.566168,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-01-25"
   },
   {
     "season": 11,
@@ -906,7 +1006,8 @@
     "location": "Syndale, Kent",
     "lat": 51.313727,
     "lng": 0.860548,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-02-01"
   },
   {
     "season": 11,
@@ -915,7 +1016,8 @@
     "location": "Green Island, Dorset",
     "lat": 50.67893,
     "lng": -1.990799,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-02-08"
   },
   {
     "season": 11,
@@ -924,7 +1026,8 @@
     "location": "The Old Furnace, Oakamoor, Staffordshire",
     "lat": 52.98913,
     "lng": -1.939713,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-02-15"
   },
   {
     "season": 11,
@@ -933,7 +1036,8 @@
     "location": "Goldcliff, Newport",
     "lat": 51.532536,
     "lng": -2.90395,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-02-22"
   },
   {
     "season": 11,
@@ -942,7 +1046,8 @@
     "location": "Wittenham Clumps, Oxfordshire",
     "lat": 51.627914,
     "lng": -1.180515,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-02-29"
   },
   {
     "season": 11,
@@ -951,7 +1056,8 @@
     "location": "Nassington, Northamptonshire",
     "lat": 52.552655,
     "lng": -0.433747,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-03-07"
   },
   {
     "season": 11,
@@ -960,7 +1066,8 @@
     "location": "Ipswich, Suffolk",
     "lat": 52.076522,
     "lng": 1.132127,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-03-14"
   },
   {
     "season": 11,
@@ -969,7 +1076,8 @@
     "location": "Roxburgh, Scottish Borders",
     "lat": 55.597499,
     "lng": -2.448431,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-03-21"
   },
   {
     "season": 11,
@@ -978,7 +1086,8 @@
     "location": "Cranborne Chase, Dorset",
     "lat": 50.928594,
     "lng": -2.039061,
-    "year": "2004"
+    "year": "2004",
+    "date": "2004-03-28"
   },
   {
     "season": 12,
@@ -987,7 +1096,8 @@
     "location": "Chenies Manor House, Buckinghamshire",
     "lat": 51.674775,
     "lng": -0.533114,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-01-02"
   },
   {
     "season": 12,
@@ -996,7 +1106,8 @@
     "location": "Nether Poppleton, North Yorkshire",
     "lat": 53.988279,
     "lng": -1.148894,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-01-09"
   },
   {
     "season": 12,
@@ -1005,7 +1116,8 @@
     "location": "Warton, Lancashire",
     "lat": 53.735285,
     "lng": -2.935246,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-01-16"
   },
   {
     "season": 12,
@@ -1014,7 +1126,8 @@
     "location": "Drumlanrig, Dumfries and Galloway",
     "lat": 55.271321,
     "lng": -3.80762,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-01-23"
   },
   {
     "season": 12,
@@ -1023,7 +1136,8 @@
     "location": "Northborough, Cambridgeshire",
     "lat": 52.662008,
     "lng": -0.29183,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-01-30"
   },
   {
     "season": 12,
@@ -1032,7 +1146,8 @@
     "location": "Bursledon, Hampshire",
     "lat": 50.891844,
     "lng": -1.288816,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-02-06"
   },
   {
     "season": 12,
@@ -1041,7 +1156,8 @@
     "location": "Standish, Gloucestershire",
     "lat": 51.778168,
     "lng": -2.29093,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-02-13"
   },
   {
     "season": 12,
@@ -1050,7 +1166,8 @@
     "location": "Wemyss, Fife",
     "lat": 56.162351,
     "lng": -3.057839,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-02-20"
   },
   {
     "season": 12,
@@ -1059,7 +1176,8 @@
     "location": "St Osyth, Essex",
     "lat": 51.798826,
     "lng": 1.06306,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-02-27"
   },
   {
     "season": 12,
@@ -1068,7 +1186,8 @@
     "location": "South Perrott, Dorset",
     "lat": 50.844866,
     "lng": -2.752691,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-03-06"
   },
   {
     "season": 12,
@@ -1077,7 +1196,8 @@
     "location": "Skipsea, East Riding of Yorkshire",
     "lat": 53.967614,
     "lng": -0.213551,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-03-13"
   },
   {
     "season": 12,
@@ -1086,7 +1206,8 @@
     "location": "South Shields, Tyne and Wear",
     "lat": 55.000462,
     "lng": -1.432911,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-03-20"
   },
   {
     "season": 12,
@@ -1095,7 +1216,8 @@
     "location": "Hanslope, Buckinghamshire",
     "lat": 52.126082,
     "lng": -0.873735,
-    "year": "2005"
+    "year": "2005",
+    "date": "2005-04-03"
   },
   {
     "season": 13,
@@ -1104,7 +1226,8 @@
     "location": "Glendon, Northamptonshire",
     "lat": 52.423777,
     "lng": -0.757779,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-01-22"
   },
   {
     "season": 13,
@@ -1113,7 +1236,8 @@
     "location": "Withington, Gloucestershire",
     "lat": 51.832918,
     "lng": -1.952569,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-01-29"
   },
   {
     "season": 13,
@@ -1122,7 +1246,8 @@
     "location": "Manchester, Greater Manchester",
     "lat": 53.487311,
     "lng": -2.236522,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-02-05"
   },
   {
     "season": 13,
@@ -1131,7 +1256,8 @@
     "location": "Esher, Surrey",
     "lat": 51.37374,
     "lng": -0.376815,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-02-12"
   },
   {
     "season": 13,
@@ -1140,7 +1266,8 @@
     "location": "Utrecht, Netherlands",
     "lat": 52.080317,
     "lng": 5.023004,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-02-19"
   },
   {
     "season": 13,
@@ -1149,7 +1276,8 @@
     "location": "Eastry, Kent",
     "lat": 51.256012,
     "lng": 1.312794,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-02-26"
   },
   {
     "season": 13,
@@ -1158,7 +1286,8 @@
     "location": "Brimham, Harrogate, North Yorkshire",
     "lat": 54.062747,
     "lng": -1.662743,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-03-05"
   },
   {
     "season": 13,
@@ -1167,7 +1296,8 @@
     "location": "Queenborough, Kent",
     "lat": 51.416134,
     "lng": 0.748727,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-03-12"
   },
   {
     "season": 13,
@@ -1176,7 +1306,8 @@
     "location": "Blackpatch, West Sussex",
     "lat": 50.874978,
     "lng": -0.443323,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-03-19"
   },
   {
     "season": 13,
@@ -1185,7 +1316,8 @@
     "location": "Islip, Oxfordshire",
     "lat": 51.82505,
     "lng": -1.232742,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-03-26"
   },
   {
     "season": 13,
@@ -1194,7 +1326,8 @@
     "location": "Ffrith, Flintshire",
     "lat": 53.090283,
     "lng": -3.069603,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-04-02"
   },
   {
     "season": 13,
@@ -1203,7 +1336,8 @@
     "location": "Alfoldean, Horsham, West Sussex",
     "lat": 51.0852,
     "lng": -0.4046,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-04-09"
   },
   {
     "season": 13,
@@ -1212,7 +1346,8 @@
     "location": "Applecross, Scottish Highlands",
     "lat": 57.43176,
     "lng": -5.81387,
-    "year": "2006"
+    "year": "2006",
+    "date": "2006-04-16"
   },
   {
     "season": 14,
@@ -1221,7 +1356,8 @@
     "location": "Mount Murray, Isle of Man",
     "lat": 54.140615,
     "lng": -4.552331,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-01-14"
   },
   {
     "season": 14,
@@ -1230,7 +1366,8 @@
     "location": "Blacklands, near Frome, Somerset",
     "lat": 51.28541,
     "lng": -2.336253,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-01-21"
   },
   {
     "season": 14,
@@ -1239,7 +1376,8 @@
     "location": "Hooke Court, Dorset",
     "lat": 50.800806,
     "lng": -2.666475,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-01-28"
   },
   {
     "season": 14,
@@ -1248,7 +1386,8 @@
     "location": "Amlwch, Anglesey",
     "lat": 53.405465,
     "lng": -4.395224,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-02-04"
   },
   {
     "season": 14,
@@ -1257,7 +1396,8 @@
     "location": "Sandgate, Kent",
     "lat": 51.076135,
     "lng": 1.130013,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-02-11"
   },
   {
     "season": 14,
@@ -1266,7 +1406,8 @@
     "location": "Stilton, Cambridgeshire",
     "lat": 52.493863,
     "lng": -0.27964,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-02-18"
   },
   {
     "season": 14,
@@ -1275,7 +1416,8 @@
     "location": "Wicken, Northamptonshire",
     "lat": 52.04817,
     "lng": -0.914954,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-02-25"
   },
   {
     "season": 14,
@@ -1284,7 +1426,8 @@
     "location": "Warburton, Greater Manchester",
     "lat": 53.396554,
     "lng": -2.438536,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-03-04"
   },
   {
     "season": 14,
@@ -1293,7 +1436,8 @@
     "location": "Dotton, Devon",
     "lat": 50.689403,
     "lng": -3.295137,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-03-11"
   },
   {
     "season": 14,
@@ -1302,7 +1446,8 @@
     "location": "Chesham Bois, Buckinghamshire",
     "lat": 51.688032,
     "lng": -0.600434,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-03-18"
   },
   {
     "season": 14,
@@ -1311,7 +1456,8 @@
     "location": "Godstone, Surrey",
     "lat": 51.2401,
     "lng": -0.0666,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-03-25"
   },
   {
     "season": 14,
@@ -1320,7 +1466,8 @@
     "location": "Poulton, Cheshire",
     "lat": 53.125909,
     "lng": -2.888253,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-04-01"
   },
   {
     "season": 14,
@@ -1329,7 +1476,8 @@
     "location": "Bodmin Moor, Cornwall",
     "lat": 50.603806,
     "lng": -4.627464,
-    "year": "2007"
+    "year": "2007",
+    "date": "2007-04-08"
   },
   {
     "season": 15,
@@ -1338,7 +1486,8 @@
     "location": "Codnor Castle, Derbyshire",
     "lat": 53.045125,
     "lng": -1.354947,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-01-06"
   },
   {
     "season": 15,
@@ -1347,7 +1496,8 @@
     "location": "Binchester, County Durham",
     "lat": 54.676036,
     "lng": -1.674253,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-01-13"
   },
   {
     "season": 15,
@@ -1356,7 +1506,8 @@
     "location": "Allasdale, Barra, Western Isles",
     "lat": 56.995162,
     "lng": -7.509125,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-01-20"
   },
   {
     "season": 15,
@@ -1365,7 +1516,8 @@
     "location": "Towcester, Northamptonshire",
     "lat": 52.150658,
     "lng": -0.95281,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-01-27"
   },
   {
     "season": 15,
@@ -1374,7 +1526,8 @@
     "location": "Coberley, Gloucestershire",
     "lat": 51.835399,
     "lng": -2.049679,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-02-03"
   },
   {
     "season": 15,
@@ -1383,7 +1536,8 @@
     "location": "South London",
     "lat": 51.470522,
     "lng": 0.071049,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-02-10"
   },
   {
     "season": 15,
@@ -1392,7 +1546,8 @@
     "location": "Hunstrete, Somerset",
     "lat": 51.356569,
     "lng": -2.509777,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-02-17"
   },
   {
     "season": 15,
@@ -1401,7 +1556,8 @@
     "location": "Stonton Wyville, Leicestershire",
     "lat": 52.533367,
     "lng": -0.908772,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-02-24"
   },
   {
     "season": 15,
@@ -1410,7 +1566,8 @@
     "location": "Dungannon, Northern Ireland",
     "lat": 54.5058,
     "lng": -6.7674,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-03-02"
   },
   {
     "season": 15,
@@ -1419,7 +1576,8 @@
     "location": "Padstow, North Cornwall",
     "lat": 50.556811,
     "lng": -4.951477,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-03-09"
   },
   {
     "season": 15,
@@ -1428,7 +1586,8 @@
     "location": "Hamsterley, County Durham",
     "lat": 54.692457,
     "lng": -1.840365,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-03-16"
   },
   {
     "season": 15,
@@ -1437,7 +1596,8 @@
     "location": "Wickenby, Lincolnshire",
     "lat": 53.336229,
     "lng": -0.358506,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-03-23"
   },
   {
     "season": 15,
@@ -1446,7 +1606,8 @@
     "location": "Portskewett, Monmouthshire",
     "lat": 51.58904,
     "lng": -2.725399,
-    "year": "2008"
+    "year": "2008",
+    "date": "2008-03-30"
   },
   {
     "season": 16,
@@ -1455,7 +1616,8 @@
     "location": "Friar's Wash, Hertfordshire",
     "lat": 51.8193,
     "lng": -0.4045,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-01-04"
   },
   {
     "season": 16,
@@ -1464,7 +1626,8 @@
     "location": "Scargill, County Durham",
     "lat": 54.49173,
     "lng": -1.91868,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-01-11"
   },
   {
     "season": 16,
@@ -1473,7 +1636,8 @@
     "location": "Knockdhu, County Antrim",
     "lat": 54.89111,
     "lng": -5.905278,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-01-18"
   },
   {
     "season": 16,
@@ -1482,7 +1646,8 @@
     "location": "Caerwent, Monmouthshire",
     "lat": 51.6133,
     "lng": -2.77,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-01-25"
   },
   {
     "season": 16,
@@ -1491,7 +1656,8 @@
     "location": "Rise Hill, Cumbria",
     "lat": 54.29789,
     "lng": -2.35983,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-02-01"
   },
   {
     "season": 16,
@@ -1500,7 +1666,8 @@
     "location": "Salisbury Cathedral, Wiltshire",
     "lat": 51.064722,
     "lng": -1.7975,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-02-08"
   },
   {
     "season": 16,
@@ -1509,7 +1676,8 @@
     "location": "Radcot, Oxfordshire",
     "lat": 51.693081,
     "lng": -1.588644,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-02-15"
   },
   {
     "season": 16,
@@ -1518,7 +1686,8 @@
     "location": "Colworth, Bedfordshire",
     "lat": 52.23212,
     "lng": -0.57711,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-02-22"
   },
   {
     "season": 16,
@@ -1527,7 +1696,8 @@
     "location": "Looe, Cornwall",
     "lat": 50.34086,
     "lng": -4.45412,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-03-01"
   },
   {
     "season": 16,
@@ -1536,7 +1706,8 @@
     "location": "Lincoln's Inn, London",
     "lat": 51.516448,
     "lng": -0.11376,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-03-08"
   },
   {
     "season": 16,
@@ -1545,7 +1716,8 @@
     "location": "Chapel Head, Cambridgeshire",
     "lat": 52.415706,
     "lng": -0.028039,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-03-15"
   },
   {
     "season": 16,
@@ -1554,7 +1726,8 @@
     "location": "Ulnaby, County Durham",
     "lat": 54.549014,
     "lng": -1.649417,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-03-22"
   },
   {
     "season": 16,
@@ -1563,7 +1736,8 @@
     "location": "Blythburgh, Suffolk",
     "lat": 52.32183,
     "lng": 1.5964,
-    "year": "2009"
+    "year": "2009",
+    "date": "2009-03-29"
   },
   {
     "season": 17,
@@ -1572,7 +1746,8 @@
     "location": "Westminster Abbey, London",
     "lat": 51.49944,
     "lng": -0.1275,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-04-18"
   },
   {
     "season": 17,
@@ -1581,7 +1756,8 @@
     "location": "Isle of Mull, Inner Hebrides",
     "lat": 56.61167,
     "lng": -6.08111,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-04-25"
   },
   {
     "season": 17,
@@ -1590,7 +1766,8 @@
     "location": "Piercebridge, County Durham",
     "lat": 54.53528,
     "lng": -1.67444,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-05-02"
   },
   {
     "season": 17,
@@ -1599,7 +1776,8 @@
     "location": "Sutton Courtenay, Oxfordshire(actually Drayton, Oxfordshire)",
     "lat": 51.63972,
     "lng": -1.29528,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-05-09"
   },
   {
     "season": 17,
@@ -1608,7 +1786,8 @@
     "location": "Hopton Castle, Shropshire",
     "lat": 52.39583,
     "lng": -2.93167,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-05-16"
   },
   {
     "season": 17,
@@ -1617,7 +1796,8 @@
     "location": "Mildenhall, Wiltshire",
     "lat": 51.42306,
     "lng": -1.69083,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-05-23"
   },
   {
     "season": 17,
@@ -1626,7 +1806,8 @@
     "location": "Norman Cross, Cambridgeshire",
     "lat": 52.50556,
     "lng": -0.29028,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-10-03"
   },
   {
     "season": 17,
@@ -1635,7 +1816,8 @@
     "location": "Tregruk Castle, Llangybi, Monmouthshire",
     "lat": 51.67139,
     "lng": -2.92083,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-10-10"
   },
   {
     "season": 17,
@@ -1644,7 +1826,8 @@
     "location": "Governor's Green, Portsmouth",
     "lat": 50.78861,
     "lng": -1.10306,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-10-24"
   },
   {
     "season": 17,
@@ -1653,7 +1836,8 @@
     "location": "Burford, Oxfordshire",
     "lat": 51.80778,
     "lng": -1.63694,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-10-31"
   },
   {
     "season": 17,
@@ -1662,7 +1846,8 @@
     "location": "Litlington, Cambridgeshire",
     "lat": 52.06583,
     "lng": -0.08722,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-11-07"
   },
   {
     "season": 17,
@@ -1671,7 +1856,8 @@
     "location": "Dinmore Hill, Herefordshire",
     "lat": 52.16083,
     "lng": -2.70111,
-    "year": "2010"
+    "year": "2010",
+    "date": "2010-11-14"
   },
   {
     "season": 18,
@@ -1680,7 +1866,8 @@
     "location": "Tottiford Reservoir, Devon",
     "lat": 50.636,
     "lng": -3.683,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-02-06"
   },
   {
     "season": 18,
@@ -1689,7 +1876,8 @@
     "location": "West Langton, Leicestershire",
     "lat": 52.52583,
     "lng": -0.94,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-02-13"
   },
   {
     "season": 18,
@@ -1698,7 +1886,8 @@
     "location": "High Ham, Somerset",
     "lat": 51.06167,
     "lng": -2.82639,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-02-20"
   },
   {
     "season": 18,
@@ -1707,7 +1896,8 @@
     "location": "Les Gellettes, Jersey",
     "lat": 49.20972,
     "lng": -2.16,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-02-27"
   },
   {
     "season": 18,
@@ -1716,7 +1906,8 @@
     "location": "Derwentcote, County Durham",
     "lat": 54.90389,
     "lng": -1.79722,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-03-06"
   },
   {
     "season": 18,
@@ -1725,7 +1916,8 @@
     "location": "Castor, Cambridgeshire",
     "lat": 52.57278,
     "lng": -0.34278,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-03-13"
   },
   {
     "season": 18,
@@ -1734,7 +1926,8 @@
     "location": "Groby, Leicestershire",
     "lat": 52.66389,
     "lng": -1.22694,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-03-20"
   },
   {
     "season": 18,
@@ -1743,7 +1936,8 @@
     "location": "Mont Orgueil, Jersey",
     "lat": 49.19944,
     "lng": -2.01944,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-03-27"
   },
   {
     "season": 18,
@@ -1752,7 +1946,8 @@
     "location": "Llancaiach Fawr, South Wales",
     "lat": 51.66139,
     "lng": -3.28139,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-04-03"
   },
   {
     "season": 18,
@@ -1761,7 +1956,8 @@
     "location": "Buck Mill, Somerset",
     "lat": 51.05083,
     "lng": -2.36361,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-04-10"
   },
   {
     "season": 18,
@@ -1770,7 +1966,8 @@
     "location": "Bedford Purlieus Wood, Cambridgeshire",
     "lat": 52.58694,
     "lng": -0.45972,
-    "year": "2011"
+    "year": "2011",
+    "date": "2011-04-17"
   },
   {
     "season": 19,
@@ -1779,7 +1976,8 @@
     "location": "Gateholm Island, Pembrokeshire",
     "lat": 51.71944,
     "lng": -5.23056,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-01-22"
   },
   {
     "season": 19,
@@ -1788,7 +1986,8 @@
     "location": "Bitterley, Shropshire",
     "lat": 52.39139,
     "lng": -2.63222,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-01-29"
   },
   {
     "season": 19,
@@ -1797,7 +1996,8 @@
     "location": "Dunwich, Suffolk",
     "lat": 52.27611,
     "lng": 1.63,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-02-05"
   },
   {
     "season": 19,
@@ -1806,7 +2006,8 @@
     "location": "Newmarket, Suffolk",
     "lat": 52.24389,
     "lng": 0.40722,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-02-12"
   },
   {
     "season": 19,
@@ -1815,7 +2016,8 @@
     "location": "Beadnell, Northumberland",
     "lat": 55.55111,
     "lng": -1.62167,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-02-19"
   },
   {
     "season": 19,
@@ -1824,7 +2026,8 @@
     "location": "Pentrechwyth, Swansea",
     "lat": 51.63389,
     "lng": -3.93306,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-02-26"
   },
   {
     "season": 19,
@@ -1833,7 +2036,8 @@
     "location": "Colne Priory, Essex",
     "lat": 51.92667,
     "lng": 0.71,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-03-04"
   },
   {
     "season": 19,
@@ -1842,7 +2046,8 @@
     "location": "Kenfig, Bridgend",
     "lat": 51.52889,
     "lng": -3.72889,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-03-18"
   },
   {
     "season": 19,
@@ -1851,7 +2056,8 @@
     "location": "Caerleon, Newport",
     "lat": 51.60667,
     "lng": -2.96611,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-03-25"
   },
   {
     "season": 19,
@@ -1860,7 +2066,8 @@
     "location": "Crewkerne, Somerset",
     "lat": 50.89222,
     "lng": -2.82472,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-04-01"
   },
   {
     "season": 19,
@@ -1869,7 +2076,8 @@
     "location": "Clipstone, Nottinghamshire",
     "lat": 53.17667,
     "lng": -1.09889,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-04-08"
   },
   {
     "season": 19,
@@ -1878,7 +2086,8 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-04-29"
   },
   {
     "season": 19,
@@ -1887,7 +2096,8 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-05-13"
   },
   {
     "season": 20,
@@ -1896,7 +2106,8 @@
     "location": "Grantham, Lincolnshire",
     "lat": 52.93139,
     "lng": -0.61389,
-    "year": "2012"
+    "year": "2012",
+    "date": "2012-11-11"
   },
   {
     "season": 20,
@@ -1905,7 +2116,8 @@
     "location": "Brancaster, Norfolk",
     "lat": 52.96389,
     "lng": 0.65194,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-01-06"
   },
   {
     "season": 20,
@@ -1914,7 +2126,8 @@
     "location": "Ely, Cardiff",
     "lat": 51.46722,
     "lng": -3.24861,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-01-13"
   },
   {
     "season": 20,
@@ -1923,7 +2136,8 @@
     "location": "Henham Park, Suffolk",
     "lat": 52.34167,
     "lng": 1.60111,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-01-20"
   },
   {
     "season": 20,
@@ -1932,7 +2146,8 @@
     "location": "Figheldean, Wiltshire",
     "lat": 51.22111,
     "lng": -1.76417,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-01-27"
   },
   {
     "season": 20,
@@ -1941,7 +2156,8 @@
     "location": "Coniston, Cumbria",
     "lat": 54.38111,
     "lng": -3.10306,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-02-03"
   },
   {
     "season": 20,
@@ -1950,7 +2166,8 @@
     "location": "Oakham Castle, Rutland",
     "lat": 52.67083,
     "lng": -0.7275,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-02-10"
   },
   {
     "season": 20,
@@ -1959,7 +2176,8 @@
     "location": "Dropshort, Oxfordshire",
     "lat": 51.64167,
     "lng": -1.28722,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-02-17"
   },
   {
     "season": 20,
@@ -1968,7 +2186,8 @@
     "location": "Dundrum Castle, County Down",
     "lat": 54.26194,
     "lng": -5.84472,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-02-24"
   },
   {
     "season": 20,
@@ -1977,7 +2196,8 @@
     "location": "The More, Moor Park, Hertfordshire",
     "lat": 51.63389,
     "lng": -0.43722,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-03-03"
   },
   {
     "season": 20,
@@ -1986,7 +2206,8 @@
     "location": "Upton Castle, Cosheston, Pembrokeshire",
     "lat": 51.70694,
     "lng": -4.86861,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-03-10"
   },
   {
     "season": 20,
@@ -1995,7 +2216,8 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-03-17"
   },
   {
     "season": 20,
@@ -2004,7 +2226,8 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2013"
+    "year": "2013",
+    "date": "2013-03-24"
   },
   {
     "season": 21,
@@ -2013,7 +2236,8 @@
     "location": "Lizard Peninsula, Cornwall",
     "lat": null,
     "lng": null,
-    "year": "2022"
+    "year": "2022",
+    "date": "2022-03-20"
   },
   {
     "season": 21,
@@ -2022,7 +2246,8 @@
     "location": "Broughton Castle, Oxfordshire",
     "lat": null,
     "lng": null,
-    "year": "2022"
+    "year": "2022",
+    "date": "2022-04-08"
   },
   {
     "season": 21,
@@ -2031,7 +2256,8 @@
     "location": "Halston Hall, Shropshire",
     "lat": null,
     "lng": null,
-    "year": "2023"
+    "year": "2023",
+    "date": "2023-04-01"
   },
   {
     "season": 21,
@@ -2040,7 +2266,8 @@
     "location": "Winfarthing, Norfolk",
     "lat": null,
     "lng": null,
-    "year": "2023"
+    "year": "2023",
+    "date": "2023-07-02"
   },
   {
     "season": 22,
@@ -2049,7 +2276,8 @@
     "location": "Halston Hall, Whittington",
     "lat": null,
     "lng": null,
-    "year": "2023"
+    "year": "2023",
+    "date": "2023-03-26"
   },
   {
     "season": 22,
@@ -2058,7 +2286,8 @@
     "location": "Winfarthing, Norfolk",
     "lat": null,
     "lng": null,
-    "year": "2023"
+    "year": "2023",
+    "date": "2023-07-02"
   },
   {
     "season": 22,
@@ -2067,7 +2296,8 @@
     "location": "Vlochos, Greece",
     "lat": null,
     "lng": null,
-    "year": ""
+    "year": "",
+    "date": ""
   },
   {
     "season": 23,
@@ -2076,7 +2306,8 @@
     "location": "Modbury",
     "lat": null,
     "lng": null,
-    "year": "2024"
+    "year": "2024",
+    "date": "2024-04-07"
   },
   {
     "season": 23,
@@ -2085,7 +2316,8 @@
     "location": "Dorset",
     "lat": null,
     "lng": null,
-    "year": "2024"
+    "year": "2024",
+    "date": "2024-05-20"
   },
   {
     "season": "others",
@@ -2094,7 +2326,8 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2000"
+    "year": "2000",
+    "date": "2000-12-27"
   },
   {
     "season": "others",
@@ -2103,7 +2336,8 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2001"
+    "year": "2001",
+    "date": "2001-01-07"
   },
   {
     "season": "others",
@@ -2112,6 +2346,7 @@
     "location": "N/A",
     "lat": null,
     "lng": null,
-    "year": "2002"
+    "year": "2002",
+    "date": "2002-12-27"
   }
 ]

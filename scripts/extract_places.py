@@ -53,7 +53,6 @@ import os
 import re
 import csv
 import json
-import html
 import argparse
 import sys
 import time
@@ -214,6 +213,7 @@ def load_existing_entries(path):
         if not tm:
             continue
         lm = re.search(r'location:\s*"((?:[^"\\]|\\.)*)"', blob)
+        dm = re.search(r'date:\s*"([^"]*)"', blob)
         vm = re.search(r'video:\s*"([^"]*)"', blob)
         la = re.search(r"lat:\s*(null|-?\d+(?:\.\d+)?)", blob)
         ln = re.search(r"lng:\s*(null|-?\d+(?:\.\d+)?)", blob)
@@ -221,6 +221,7 @@ def load_existing_entries(path):
         out.append({
             "title": tm.group(1),
             "location": lm.group(1) if lm else "",
+            "date": dm.group(1) if dm else "",
             "video": vm.group(1) if vm else "",
             "lat": la.group(1) if la else "null",
             "lng": ln.group(1) if ln else "null",
@@ -352,14 +353,21 @@ def find_apple_url(text):
     return ""
 
 
+def iso_from_upload(d):
+    """yt-dlp upload_date 'YYYYMMDD' -> 'YYYY-MM-DD', or "" if absent/odd."""
+    d = str(d or "")
+    return "%s-%s-%s" % (d[0:4], d[4:6], d[6:8]) if len(d) == 8 and d.isdigit() else ""
+
+
 def parse_apple_videos(videos):
-    """One record per video: title + its Apple pin link (if any)."""
+    """One record per video: title + its Apple pin link (if any) + publish date."""
     records = []
     for v in videos:
         records.append({
             "name": v.get("title", "") or "",         # marker title = video title
             "maps_url": find_apple_url(v.get("description", "")),
             "video_id": v.get("id", "") or "",
+            "date": iso_from_upload(v.get("upload_date")),
             "address": "",
             "lat": None,
             "lng": None,
@@ -378,54 +386,26 @@ def write_apple_js(placed, path, map_title):
         f.write("const PLACES = [\n")
         for e in placed:
             rough = ", rough: true" if e.get("rough") else ""
-            f.write('  { title: "%s", location: "%s", video: "%s", lat: %s, lng: %s%s },\n'
-                    % (e["title"], e["location"], e["video"], e["lat"], e["lng"], rough))
+            f.write('  { title: "%s", location: "%s", date: "%s", video: "%s", lat: %s, lng: %s%s },\n'
+                    % (e["title"], e["location"], e.get("date", ""), e["video"], e["lat"], e["lng"], rough))
         f.write("];\n")
 
 
-UNLISTED_HEAD = """<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<title>%(title)s</title>
-<style>
-  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 24px; color: #1a1a1a; }
-  nav.nav { font-size: 13px; margin: 0 0 16px; }
-  nav.nav a { margin-right: 2px; }
-  h1 { font-size: 22px; margin: 0 0 4px; }
-  .summary { color: #444; margin-bottom: 16px; }
-  table { border-collapse: collapse; width: 100%%; font-size: 14px; }
-  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e3e3e3; vertical-align: top; }
-  th { background: #f4f5f7; }
-  td.reason { color: #777; white-space: nowrap; }
-  a { color: #1976d2; text-decoration: none; }
-  a:hover { text-decoration: underline; }
-</style></head><body>
-"""
-
-
-def write_unlisted(unplaced, html_path, json_path, slug, page_title, map_file):
-    """Write the data + page listing videos whose spot isn't on the map."""
-    with open(json_path, "w", encoding="utf-8") as f:
-        json.dump(unplaced, f, ensure_ascii=False, indent=2)
-
-    nav = ('<nav class="nav"><a href="index.html">&larr; All maps</a> &middot; '
-           '<a href="%s">Map</a> &middot; <a href="%s-unlisted.html">Unlisted spots</a></nav>'
-           % (map_file, slug))
-    parts = [UNLISTED_HEAD % {"title": html.escape(page_title)}]
-    parts.append(nav)
-    parts.append("<h1>%s</h1>" % html.escape(page_title))
-    parts.append('<div class="summary">%d video(s) with no location to map &mdash; no shareable '
-                 'pin, and no place named in the title to fall back on.</div>' % len(unplaced))
-    parts.append('<table><thead><tr><th>Video</th><th>Why not mapped</th></tr></thead><tbody>')
-    for u in unplaced:
-        link = ('<a href="%s" target="_blank" rel="noopener">%s</a>'
-                % (html.escape(u["url"]), html.escape(u["title"]))) if u.get("url") else html.escape(u["title"])
-        parts.append('<tr><td>%s</td><td class="reason">%s</td></tr>'
-                     % (link, html.escape(u["reason"])))
-    parts.append('</tbody></table></body></html>')
-    with open(html_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(parts))
+def write_unlisted_js(unplaced, path, map_title):
+    """Write the unlisted videos as a data file, same PLACES shape as the map.
+    Coordinates are null (that's why they're unlisted); to map one, move its
+    line into <slug>.js and fill in lat/lng. The shared unlisted.js renders it."""
+    safe_title = map_title.replace('"', "'")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("// Generated by extract_places.py --apple. Videos with no mapped location.\n")
+        f.write("// Same entry shape as the map data: to map one, move its line into\n")
+        f.write("// <slug>.js and fill in lat/lng. Rendered by unlisted.js.\n\n")
+        f.write('const MAP_TITLE = "%s";\n\n' % safe_title)
+        f.write("const PLACES = [\n")
+        for u in unplaced:
+            f.write('  { title: "%s", location: "", date: "%s", video: "%s", lat: null, lng: null },\n'
+                    % (clean(u["title"]), u.get("date", ""), u["url"]))
+        f.write("];\n")
 
 
 def run_apple(videos, slug, map_title, resolve):
@@ -436,8 +416,7 @@ def run_apple(videos, slug, map_title, resolve):
     records = collect(records, resolve)
 
     js_path = os.path.join(ROOT, slug + ".js")
-    html_path = os.path.join(ROOT, slug + "-unlisted.html")
-    json_path = os.path.join(DATA, slug + "-unlisted.json")
+    unlisted_js_path = os.path.join(ROOT, slug + "-unlisted.js")
 
     # Rough fallback: for videos whose exact pin didn't resolve, try to place
     # them from the town named in the title (marked rough, shown differently).
@@ -466,15 +445,21 @@ def run_apple(videos, slug, map_title, resolve):
             continue
         old = existing.get(vu)
         if old and old["lat"] != "null" and old["lng"] != "null" and not old["rough"]:
+            if not old.get("date") and r.get("date"):
+                old["date"] = r["date"]              # fill a missing date, keep the rest
             placed.append(old)                       # preserve hand-set / exact entry
         elif r["lat"] is not None and r["lng"] is not None:
             placed.append({"title": clean(r["name"]), "location": clean(r["address"]),
-                           "video": vu, "lat": str(r["lat"]), "lng": str(r["lng"])})
+                           "date": r.get("date", ""), "video": vu,
+                           "lat": str(r["lat"]), "lng": str(r["lng"])})
         elif r.get("rough_lat") is not None:
             placed.append({"title": clean(r["name"]), "location": clean(r["rough_loc"]),
-                           "video": vu, "lat": str(r["rough_lat"]), "lng": str(r["rough_lng"]),
+                           "date": r.get("date", ""), "video": vu,
+                           "lat": str(r["rough_lat"]), "lng": str(r["rough_lng"]),
                            "rough": True})
         elif old and old["lat"] != "null" and old["lng"] != "null":
+            if not old.get("date") and r.get("date"):
+                old["date"] = r["date"]
             placed.append(old)                       # keep a previously-geocoded rough pin
         else:
             continue
@@ -491,18 +476,16 @@ def run_apple(videos, slug, map_title, resolve):
         vu = video_url(r["video_id"])
         if vu in placed_videos:
             continue
-        reason = ("Pin couldn't be resolved (private or unshared spot)"
-                  if r["maps_url"] else "No map pin or place name to go on")
-        unplaced.append({"title": r["name"], "url": vu, "maps_url": r["maps_url"], "reason": reason})
+        unplaced.append({"title": r["name"], "url": vu, "date": r.get("date", "")})
 
     exact_n = sum(1 for p in placed if not p.get("rough"))
     rough_shown = sum(1 for p in placed if p.get("rough"))
     print("Placed %d exact + %d rough; %d unlisted." % (exact_n, rough_shown, len(unplaced)))
     write_apple_js(placed, js_path, map_title)
-    write_unlisted(unplaced, html_path, json_path, slug, map_title + " — unlisted spots", slug + ".html")
+    write_unlisted_js(unplaced, unlisted_js_path, map_title)
     write_csv([{**r, "lat": r["lat"], "lng": r["lng"]} for r in records])
     print("Wrote %s (%d mapped), %s (%d unlisted)."
-          % (js_path, len(placed), html_path, len(unplaced)))
+          % (js_path, len(placed), unlisted_js_path, len(unplaced)))
 
 
 # --- Built-in demo data ---------------------------------------------------

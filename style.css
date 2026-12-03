@@ -47,6 +47,7 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, Seg
 }
 .leaflet-tooltip.yt-tip strong { font-weight: 700; }
 .leaflet-tooltip.yt-tip .approx { color: #e8820c; font-size: 11px; }
+.leaflet-tooltip.yt-tip .when { color: #888; font-size: 11px; }
 
 /* Search box (top-right of the map). */
 .map-search {
@@ -87,3 +88,29 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, Seg
 .titlebar a { font-weight: 400; font-size: 12px; color: #555; text-decoration: none; }
 .titlebar a:hover { text-decoration: underline; }
 .titlebar .hint { font-weight: 400; font-size: 12px; color: #555; }
+
+/* ---- Unlisted-spots report page (tiles of videos with no mapped location) ---- */
+.report { height: auto; padding: 24px; color: #1a1a1a; }
+.report .nav { font-size: 13px; margin: 0 0 16px; }
+.report .nav a { margin-right: 2px; color: #1976d2; text-decoration: none; }
+.report .nav a:hover { text-decoration: underline; }
+.report h1 { font-size: 22px; margin: 0 0 4px; }
+.report .summary { color: #444; margin-bottom: 20px; }
+.report .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+.report .tile { display: block; text-decoration: none; color: inherit; }
+.report .tile .thumb {
+  display: block; position: relative; width: 100%; aspect-ratio: 16 / 9;
+  border-radius: 10px; overflow: hidden; background: #e8eaed; box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+.report .tile img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.report .tile .play {
+  position: absolute; right: 8px; bottom: 8px; width: 30px; height: 21px; border-radius: 5px;
+  background: #ff0000; display: flex; align-items: center; justify-content: center;
+}
+.report .tile .play::after {
+  content: ""; border-style: solid; border-width: 5px 0 5px 9px;
+  border-color: transparent transparent transparent #fff; margin-left: 2px;
+}
+.report .tile:hover .thumb { box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+.report .tile .cap { display: block; margin-top: 8px; font-size: 13px; line-height: 1.35; }
+.report .tile .cap .when { display: block; margin-top: 2px; color: #888; font-size: 12px; }

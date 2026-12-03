@@ -25,6 +25,14 @@
       ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   }
 
+  // "2026-11-15" -> "15 Nov 2026". Leaves anything unparseable as-is.
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function fmtDate(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ""));
+    if (!m) return iso || "";
+    return parseInt(m[3], 10) + " " + MONTHS[parseInt(m[2], 10) - 1] + " " + m[1];
+  }
+
   // Title bar with a link back to the home page, plus any per-channel links.
   const bar = document.getElementById("titlebar");
   if (bar) {
@@ -65,6 +73,8 @@
     if (place.video_title && place.video_title !== place.title) {
       lines.push(esc(place.video_title));
     }
+    // Date (broadcast date for Time Team, upload date for Scape & Destroy).
+    if (place.date) lines.push('<span class="when">' + esc(fmtDate(place.date)) + "</span>");
     // Rough placement: location came from the title, not an exact pin.
     if (place.rough) lines.push('<span class="approx">approximate location</span>');
     return lines.join("<br>");

@@ -23,7 +23,9 @@ youtube-maps/
   scape-and-destroy.html       A channel page (links to its unlisted-spots page)
   scape-and-destroy.js         That channel's data (one spot per video)
   scape-and-destroy.png        That channel's home-page thumbnail
-  scape-and-destroy-unlisted.html   Videos whose spot has no shareable pin
+  scape-and-destroy-unlisted.html   Thin page: loads its data + unlisted.js
+  scape-and-destroy-unlisted.js     Videos with no mapped location (same shape as the map data)
+  unlisted.js                  Shared renderer for the unlisted-spots pages
   scripts/
     fetch_channel.py           Pulls video metadata from a channel
     extract_places.py          Pulls locations from descriptions (Google shop labels, or --apple per-video pins)
@@ -221,12 +223,17 @@ The `--apple` run reads every video and places it into one of three tiers:
 3. **Unlisted** — no pin and no place name in the title. Listed on a separate
    page instead of the map.
 
-It writes two things at the root:
+It writes two data files at the root, both using the same `PLACES` shape:
 
 - `scape-and-destroy.js` — the map data (exact + rough spots; `rough: true`
   flags the approximate ones)
-- `scape-and-destroy-unlisted.html` — the videos with no location at all,
-  backed by `data/scape-and-destroy-unlisted.json`
+- `scape-and-destroy-unlisted.js` — the videos with no location at all, as
+  `PLACES` entries with `lat`/`lng` null. The thin `scape-and-destroy-unlisted.html`
+  renders these as thumbnail tiles via the shared `unlisted.js`.
+
+Because both files share the entry shape, mapping a video by hand is just
+moving its line from `scape-and-destroy-unlisted.js` into `scape-and-destroy.js`
+and filling in `lat`/`lng`.
 
 Both are regenerated on each run, and the map `.js` is non-destructive: any
 coordinates you set by hand are kept. The page and home-page card already exist,

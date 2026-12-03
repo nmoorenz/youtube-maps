@@ -97,7 +97,10 @@ HTML_HEAD = """<!DOCTYPE html>
   nav.nav { font-size: 13px; margin: 0 0 16px; }
   nav.nav a { margin-right: 2px; }
   h1 { font-size: 22px; margin: 0 0 4px; }
-  .summary { color: #444; margin-bottom: 16px; }
+  .summary { color: #444; margin-bottom: 8px; }
+  .source { color: #444; font-size: 13px; margin-bottom: 16px; }
+  .source a { color: #1976d2; text-decoration: none; }
+  .source a:hover { text-decoration: underline; }
   table { border-collapse: collapse; width: 100%%; font-size: 13px; }
   th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e3e3e3; vertical-align: top; }
   th { position: sticky; top: 0; background: #f4f5f7; cursor: pointer; }
@@ -134,6 +137,9 @@ def write_html(rows, path, title):
     parts.append('<div class="summary">%d episodes &middot; <strong>%d found</strong> (%.0f%%) &middot; '
                  '%d missing &middot; %d with coordinates</div>'
                  % (total, found, pct, total - found, with_coords))
+    parts.append('<div class="source">Episode list from '
+                 '<a href="https://en.wikipedia.org/wiki/List_of_Time_Team_episodes" '
+                 'target="_blank" rel="noopener">Wikipedia: List of Time Team episodes</a>.</div>')
 
     # Per-season breakdown
     parts.append('<div class="seasons"><strong>By series:</strong> ')

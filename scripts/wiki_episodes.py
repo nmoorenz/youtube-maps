@@ -39,6 +39,24 @@ TAG_RE = re.compile(r"<[^>]+>")
 COORD_RE = re.compile(r"(\d+(?:\.\d+)?)\s*°\s*([NS]).{0,60}?(\d+(?:\.\d+)?)\s*°\s*([EW])", re.S)
 YEAR_RE = re.compile(r"\b(19\d{2}|20\d{2})\b")
 
+_MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july",
+     "august", "september", "october", "november", "december"], start=1)}
+_DATE_RE = re.compile(r"\b(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})\b")
+
+
+def to_iso_date(text):
+    """Parse a 'D Month YYYY' date into 'YYYY-MM-DD', or "" if not present
+    (e.g. 'Unaired', 'TBA', 'N/A', or a bare year)."""
+    m = _DATE_RE.search(text or "")
+    if not m:
+        return ""
+    day, month, year = m.group(1), m.group(2).lower(), m.group(3)
+    mon = _MONTHS.get(month)
+    if not mon:
+        return ""
+    return "%s-%02d-%02d" % (year, mon, int(day))
+
 
 def fetch(url):
     req = urllib.request.Request(url, headers={
@@ -131,13 +149,13 @@ def parse_episodes(page):
             if i_ep is not None and i_ep < len(raw):
                 mnum = re.search(r"\d+", strip_tags(raw[i_ep]))
                 episode = mnum.group(0) if mnum else ""
-            # Year from the release-date cell (strip tags first — Wikipedia hides
-            # the ISO date inside a <span>, so the raw HTML has no plain "(YYYY-...)").
-            year = ""
+            # Date from the release-date cell. Wikipedia lists the original
+            # broadcast date (there is no dig-date column), e.g. "16 January 1994".
+            # Keep the full date as ISO (yyyy-mm-dd) plus the year on its own.
             date_text = strip_tags(raw[i_date]) if i_date is not None and i_date < len(raw) else strip_tags(r)
+            iso = to_iso_date(date_text)
             ym = YEAR_RE.search(date_text)
-            if ym:
-                year = ym.group(1)
+            year = ym.group(1) if ym else (iso[:4] if iso else "")
             episodes.append({
                 "season": season if season is not None else "",
                 "episode": episode,
@@ -146,6 +164,7 @@ def parse_episodes(page):
                 "lat": lat,
                 "lng": lng,
                 "year": year,
+                "date": iso,
             })
     return episodes
 
