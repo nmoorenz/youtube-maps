@@ -59,22 +59,22 @@
   // Points that only have a title (e.g. the noodle map) show a single line.
   function labelHTML(place) {
     const lines = [];
-    // Line 1: Wikipedia episode title.
+    // Line 1: title.
     if (place.title) lines.push('<strong>' + esc(place.title) + '</strong>');
-    // Line 2: location + "Sx Ey" on one line.
+    // Line 2: location + "Sx Ey" + date, all on one line.
+    // (date: broadcast date for Time Team, upload date for Scape & Destroy.)
     const s = place.season, e = place.episode;
     const hasSE = s !== undefined && s !== null && s !== "" &&
                   e !== undefined && e !== null && e !== "";
     const bits = [];
     if (place.location) bits.push(esc(place.location));
     if (hasSE) bits.push("S" + esc(s) + " E" + esc(e));
+    if (place.date) bits.push('<span class="when">' + esc(fmtDate(place.date)) + "</span>");
     if (bits.length) lines.push(bits.join(", "));
-    // Line 3: YouTube title, when it differs from the episode title.
+    // Then: YouTube title, when it differs from the episode title.
     if (place.video_title && place.video_title !== place.title) {
       lines.push(esc(place.video_title));
     }
-    // Date (broadcast date for Time Team, upload date for Scape & Destroy).
-    if (place.date) lines.push('<span class="when">' + esc(fmtDate(place.date)) + "</span>");
     // Rough placement: location came from the title, not an exact pin.
     if (place.rough) lines.push('<span class="approx">approximate location</span>');
     return lines.join("<br>");
